@@ -4,7 +4,7 @@ A simple, colorful **terminal-based todo app** written in Rust with no dependenc
 
 ---
 
-inspired by freecodecamp tutorial 
+inspired by this freecodecamp [tutorial](https://www.freecodecamp.org/news/how-to-build-a-to-do-app-with-rust/)
 
 ##  Features
 
@@ -14,7 +14,7 @@ inspired by freecodecamp tutorial
 -  Progress bar (Linux-style)
 -  Complete tasks by **number or name**
 -  Short flags (`-a`, `-c`, `-l`)
--  Zero external crates
+-  No external crates
 
 ---
 
@@ -23,6 +23,6 @@ inspired by freecodecamp tutorial
 Clone the repository:
 
 ```bash
-git clone https://github.com/AbdoWldFial/todo-cli-rust.git
-cd todo-cli-rust
+git clone https://github.com/AbdoWldFiad/CLI_Todo.git
+cd CLI_Todo
 ```
