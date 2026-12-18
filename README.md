@@ -26,3 +26,7 @@ Clone the repository:
 git clone https://github.com/AbdoWldFiad/CLI_Todo.git
 cd CLI_Todo
 ```
+## Acknowledgment
+
+This project was developed as a learning exercise in Rust systems programming.  
+AI assistance (ChatGPT) was used to explore architectural improvements, optimization strategies, and design refinements. All implementation decisions and final structure were reviewed and integrated manually.
